@@ -58,6 +58,7 @@
 | 12  | Сертификат по информационной безопасности                                        | Нетология                           | [Смотреть скан](https://raw.githubusercontent.com/andrzejabramov/my_resume/main/img/informationSecurity.jpg)             |
 | 13  | Сертификат по Python для аналитики данных                                        | Нетология                           | [Смотреть скан](https://raw.githubusercontent.com/andrzejabramov/my_resume/main/img/python_analitic.jpg)                 |
 | 14  | Сертификат по SQL и работе с базами данных                                       | Нетология                           | [Смотреть скан](https://raw.githubusercontent.com/andrzejabramov/my_resume/main/img/SQL_DB.jpeg)                         |
+| 15  | Сертификат Единый цифровой экзамен                                               | Актион                              | [Смотреть скан](https://raw.githubusercontent.com/andrzejabramov/my_resume/main/img/Action_cert_andrzej.jpg)             |
 
 **Обязанности и достижения:**
 
